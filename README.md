@@ -56,30 +56,20 @@ The planned workflow:
 - Query and analyze the data using SQL.
 - Present findings through visualizations and documentation.
 
-6. Repository Structure
+6. Project Status
 
-connected-development/
-| README.md
-| data/
-|    ...raw/
-|    ...processed/
-| docs/
-|    ...database-schema.png
-| .gitignore
-
-7. Project Status
-
-Currently in Week 1: research question definition, data-source exploration, and preliminary database design.
+Finished Week 1: research question definition, data-source exploration, and preliminary database design.
+Currently in Week 2: export, transform and load data.
 
 The data ingestion and transformation pipeline will be developed in the following stages.
 
-8. Limitations
+7. Limitations
 
 - Data availability may vary between countries and years.
 - Different indicators may have different reporting methodologies.
 - Correlation does not establish causation.
 - Results will depend on data coverage and the selected time period.
 
-9. Future Development
+8. Future Development
 
 Potential extensions include forecasting, additional development indicators, automated data ingestion, and migration to PostgreSQL.
